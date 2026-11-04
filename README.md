@@ -62,15 +62,6 @@ Also yes… coffee powers like 90% of my code ☕⚡
 
 ---
 
-# 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SansikaDev&theme=dark&hide_border=false&include_all_commits=true&count_private=true" />
-  <br/>
-  <img src="https://nirzak-streak-stats.vercel.app/?user=SansikaDev&theme=dark&hide_border=false" />
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SansikaDev&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact" />
-</p>
 
 ---
 
