@@ -3,7 +3,7 @@
 <!-- Typing intro -->
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=2800&pause=1200&color=58A6FF&center=true&vCenter=true&multiline=true&width=680&height=100&lines=Hey+there%2C+I'm+Sansika+%F0%9F%91%8B;Full-Stack+Engineer+%7C+Builder+%7C+Learner;Turning+ideas+into+real+projects)](https://sansika.online)
  
-<br />
+<br /><br /><br /><br />
 <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" alt="Waving Hand" width="60" height="60" />
 
 ### Software Engineer · Full-Stack · Always Shipping
