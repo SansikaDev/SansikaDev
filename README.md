@@ -101,7 +101,7 @@ Also yes… coffee powers like **90%** of my code ☕⚡
 <div align="center">
 
 <a href="https://github.com/SansikaDev">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=SansikaDev&show_icons=true&theme=radical&hide_border=true&count_private=true&include_all_commits=true" alt="Sansika's GitHub stats" />
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=SansikaDev&show_icons=true&theme=radical&hide_border=true&count_private=true&include_all_commits=true" alt="Sansika's GitHub stats" />
 </a>
 &nbsp;&nbsp;
 <a href="https://github.com/SansikaDev">
@@ -111,13 +111,13 @@ Also yes… coffee powers like **90%** of my code ☕⚡
 <br /><br />
 
 <a href="https://github.com/SansikaDev">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SansikaDev&layout=compact&theme=radical&hide_border=true&langs_count=8" alt="Top Languages" />
+  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=SansikaDev&layout=compact&theme=radical&hide_border=true&langs_count=8" alt="Top Languages" />
 </a>
 
 <br /><br />
 
-<!-- Animated trophies -->
-<img src="https://github-profile-trophy.vercel.app/?username=SansikaDev&theme=radical&no-frame=true&no-bg=false&column=7&margin-w=8&margin-h=8" alt="GitHub Trophies" />
+<!-- Trophies (official vercel host is disabled — using working mirror) -->
+<img src="https://github-trophy.vercel.app/?username=SansikaDev&theme=radical&no-frame=true&no-bg=false&column=7&margin-w=8&margin-h=8" alt="GitHub Trophies" />
 
 </div>
 
@@ -142,7 +142,7 @@ Also yes… coffee powers like **90%** of my code ☕⚡
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=SansikaDev&theme=react-dark&hide_border=true&area=true" alt="Contribution Graph" />
+<img src="https://github-activity-graph.vercel.app/graph?username=SansikaDev&theme=react-dark&hide_border=true&area=true" alt="Contribution Graph" />
 
 </div>
 
